@@ -11,4 +11,6 @@
   <contextParameter xmi:id="_efTGuefzEfGiX5Aaf51uAA" comment="" name="cnx_snowflake_loginTimeout" prompt="cnx_snowflake_loginTimeout?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
   <contextParameter xmi:id="_efTGuufzEfGiX5Aaf51uAA" comment="" name="cnx_snowflake_password" prompt="cnx_snowflake_password?" promptNeeded="false" repositoryContextId="built-in" type="id_Password" value=""/>
   <contextParameter xmi:id="_tSkqEPLxEfGMaK_R6nQk3g" comment="" name="cnx_snowflake_dbSchema_bronze" prompt="cnx_snowflake_dbSchema_bronze?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_wEkwcPMZEfG6Mvn2Vn7rWg" comment="" name="cnx_snowflake_dbSchema_silver" prompt="cnx_snowflake_dbSchema_silver?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_wEkwcfMZEfG6Mvn2Vn7rWg" comment="" name="cnx_snowflake_dbSchema_gold" prompt="cnx_snowflake_dbSchema_gold?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
 </talendfile:ContextType>
