@@ -13,6 +13,9 @@
       "id" : "_efTGs-fzEfGiX5Aaf51uAA",
       "name" : "cnx_snowflake_dbSchema"
     }, {
+      "id" : "_tSkqEPLxEfGMaK_R6nQk3g",
+      "name" : "cnx_snowflake_dbSchema_bronze"
+    }, {
       "id" : "_efTGtOfzEfGiX5Aaf51uAA",
       "name" : "cnx_snowflake_jdbcParameters"
     }, {
