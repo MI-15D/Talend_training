@@ -71,6 +71,10 @@
     "version" : "Latest",
     "type" : "property"
   }, {
+    "id" : "_IsGbkPPlEfGYDszWfNdtIQ - metadata_columns_crm",
+    "version" : "Latest",
+    "type" : "schema"
+  }, {
     "id" : "_tXrNQOdQEfGiX5Aaf51uAA - metadata",
     "version" : "Latest",
     "type" : "schema"
