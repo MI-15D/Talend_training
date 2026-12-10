@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:DelimitedFileConnection xmi:id="_KemzYPSHEfGyY-CKG6Uk2w" name="promotions" dataPackage="_KemzYfSHEfGyY-CKG6Uk2w" Server="Localhost 127.0.0.1" FilePath="C:/Users/WKJG8403/Downloads/Formation_data_talend/talend-file/input-file/complementaires/promotions.csv" Format="WINDOWS" Encoding="US-ASCII" FieldSeparatorValue="&quot;;&quot;" RowSeparatorValue="&quot;\n&quot;" UseHeader="true" HeaderValue="1" FirstLineCaption="true" EscapeType="CSV" CsvOption="true"/>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_KemzYfSHEfGyY-CKG6Uk2w" name="default" dataManager="_KemzYPSHEfGyY-CKG6Uk2w">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_KemzYvSHEfGyY-CKG6Uk2w" id="_AnQTwPSHEfGyY-CKG6Uk2w" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_KemzY_SHEfGyY-CKG6Uk2w" label="promo_id" length="-1" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_KemzZPSHEfGyY-CKG6Uk2w" label="produit_id" length="-1" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_KemzZfSHEfGyY-CKG6Uk2w" label="date_debut" length="10" talendType="id_Date" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_KemzZvSHEfGyY-CKG6Uk2w" label="date_fin" length="10" talendType="id_Date" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_KemzZ_SHEfGyY-CKG6Uk2w" label="remise_pct" length="-1" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>
